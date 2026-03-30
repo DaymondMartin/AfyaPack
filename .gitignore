@@ -1,0 +1,39 @@
+# Node
+node_modules/
+.env
+.env.local
+.env.development
+.env.production
+
+# Next.js
+.next/
+/out/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test coverage
+coverage/
+
+# Editor
+.vscode/
+.idea/
+
+# Claude config and other local credentials
+mcp/claude_config.json
+
+# Build
+dist/
+build/
+
+# Misc
+.pnpm-debug.log
+
